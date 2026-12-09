@@ -65,6 +65,6 @@ com finalidade exclusivamente educacional.
 
 ## Autor
 
-Daniel Teixeira
+Daniel da Silva Teixeira
 
 Curso de Cibersegurança - Santander DIO
