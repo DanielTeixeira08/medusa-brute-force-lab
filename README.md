@@ -57,6 +57,26 @@ de conhecimentos sobre autenticação, segurança
 de redes, vulnerabilidades e medidas de prevenção
 contra ataques de força bruta.
 
+## Evidências do Projeto
+
+### 1. Login DVWA
+![Login DVWA](imagens/Login%20DVWA.png)
+
+### 2. Confirmando a entrada
+![Confirmando entrada](imagens/confirmando%20a%20entrada.png)
+
+### 3. Conteúdo dentro das listas
+![Conteúdo das listas](imagens/conteudo%20dentro%20das%20listas.png)
+
+### 4. Informações do usuário
+![Informações do usuário](imagens/informacoes%20do%20usuario.png)
+
+### 5. Listas de possíveis senhas e usuários
+![Listas](imagens/listas%20das%20possiveis%20senhas%20e%20usuarios.png)
+
+### 6. Testando entradas de acesso
+![Testes](imagens/testando%20entradas%20de%20acesso.png)
+
 ## Aviso
 
 Todos os testes foram realizados em ambiente
